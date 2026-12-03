@@ -1,0 +1,35 @@
+{
+  "name": "dsh-guard-web",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DSH 保险丝·门内保护壳:实时体检每个已挂载插件的声明一致性/重复挂载/工具名冲突,合并门外守卫 dsh-guard 的隔离状态,界面面板展示谁健康/谁有问题",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "guard",
+    "health-check",
+    "isolation"
+  ],
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md"
+  ]
+}
