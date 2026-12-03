@@ -1,0 +1,6 @@
+# dsh-guard-web — DSH 保险丝·门内保护壳 (bundle patch 层)
+# 把 guard-web 挂进 profile(cordis insert)。只读体检 + 界面报告,
+# 绝不修改任何配置;任何异常降级为"报告不可用",不影响主体。
+- insert:
+    - id: guard-web
+      name: 'dsh-guard-web'
